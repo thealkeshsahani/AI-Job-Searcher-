@@ -125,13 +125,6 @@ Open the URL Streamlit prints (usually `http://localhost:8501`).
 
 ---
 
-## 🗺️ Roadmap (Track B ideas)
-
-- LangGraph multi-step career-planning workflows
-- Real-time salary benchmarking via multiple sources
-- Application tracking with email/SMS job alerts
-- Voice-based mock interviews with speech analysis
-- User authentication + multi-service (FastAPI + PostgreSQL + Redis) deployment
 
 ---
 
