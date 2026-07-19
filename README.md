@@ -1,4 +1,4 @@
-# 💼 Job Search AI Agent (Track A — Essential)
+# 💼 Job Search AI Agent
 
 An AI-powered career assistant for the **Indian job market** that automates
 job searching, scores resumes against ATS systems, surfaces company
